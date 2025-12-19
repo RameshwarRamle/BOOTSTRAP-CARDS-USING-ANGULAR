@@ -49,3 +49,32 @@ export interface Idriver{
     lname:string,
     contact:number,
 }
+
+export interface Iusers{
+    userId:number,
+    id:number,
+    title:string,
+    body:string
+}
+
+
+export interface Iproducts{
+    title:string,
+    body:string
+}
+
+export interface Ibooks{
+    title:string,
+    body:string
+}
+
+export interface Igaming{
+    title:string,
+    body:string
+}
+
+export interface Iproduct{
+    title:string,
+    body:string
+    image:string
+}

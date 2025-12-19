@@ -1,3 +1,132 @@
+
+<div class="container mt-5 mb-5">
+  <h1 class="bg-success text-warning text-center">BOOTSTRAP CARDS USING ANGULAR</h1>
+  <h2 class="bg-success text-warning text-center">USER POSTS CARDS</h2>
+  <div class="row">
+    <div class="col-md-4 mb-3" *ngFor="let post of postarr">
+      <div class="card  h-100">
+        <div class="card-header">
+          <h2 class="mb-0" title="{{post.title}}">{{post.title}}</h2>
+        </div>
+
+        <div class="card-body">
+          <p>{{post.body}}</p>
+        </div>
+
+        <div class="card-footer d-flex justify-content-between">
+          <button mat-raised-button color="primary">Edit</button>
+          <button mat-raised-button color="warn">Remove</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div class="container mt-5">
+  <h2 class="bg-success text-warning text-center">PRODUCTS CARDS</h2>
+  <div class="row">
+    <div class="col-md-4 mb-3" *ngFor="let product of PRODUCTS">
+      <div class="card  h-100">
+        <div class="card-header">
+          <h2 class="mb-0" title="{{product.title}}">{{product.title}}</h2>
+        </div>
+
+        <div class="card-body mt-5">
+          <p>{{product.body}}</p>
+        </div>
+
+        <div class="card-footer d-flex justify-content-between">
+          <button mat-mini-fab color="primary">
+            <mat-icon>edit_square</mat-icon>
+          </button>
+          <button mat-mini-fab color="warn">
+            <mat-icon>delete</mat-icon>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div class="container mt-5">
+  <h2 class="bg-success text-warning text-center">BOOKS CARDS</h2>
+  <div class="row">
+    <div class="col-md-4 mb-3" *ngFor="let book of BOOKS">
+      <div class="card  h-100">
+        <div class="card-header">
+          <h2 class="mb-0" title="{{ book.title }}">{{book.title}}</h2>
+        </div>
+
+        <div class="card-body mt-5">
+          <p>{{book.body}}</p>
+        </div>
+
+        <div class="card-footer d-flex justify-content-between">
+          <button mat-raised-button color="primary">Edit</button>
+          <button mat-raised-button color="warn">Remove</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+<div class="container mt-5">
+  <h2 class="bg-success text-warning text-center">GAMING CARDS</h2>
+  <div class="row">
+    <div class="col-md-4 mb-3" *ngFor="let game of GAMING">
+      <mat-card class="mat-elevation-z2">
+        <mat-card-title>
+          {{game.title}}
+        </mat-card-title>
+
+        <mat-divider></mat-divider>
+        <mat-card-content class="py-3">
+          {{game.body}}
+        </mat-card-content>
+
+        <mat-divider></mat-divider>
+        <mat-card-actions class="card-footer d-flex justify-content-between">
+          <button mat-button color="primary">LIKE</button>
+          <button mat-button color="warn">SHARE</button>
+        </mat-card-actions>
+      </mat-card>
+    </div>
+  </div>
+</div>
+
+
+<div class="container mt-5">
+  <h2 class="bg-success text-warning text-center">ANIMAL CARDS</h2>
+  <div class="row">
+    <div class="col-md-4 mb-3" *ngFor="let P of PRODUCT">
+      <mat-card class="mat-elevation-z2">
+        <mat-card-title-group>
+          <mat-card-title>
+            {{ P.title }}
+          </mat-card-title>
+
+          <img mat-card-sm-image [src]="P.image" [alt]="P.title">
+        </mat-card-title-group>
+
+        <mat-card-content class="py-3">
+          {{P.body}}
+        </mat-card-content>
+
+        <mat-divider></mat-divider>
+        <mat-card-actions class="card-footer d-flex justify-content-between">
+          <button mat-button color="primary">LIKE</button>
+          <button mat-button color="warn">SHARE</button>
+        </mat-card-actions>
+      </mat-card>
+    </div>
+  </div>
+</div>
+
+
 <div class="container mt-5 mb-5">
   <div class="row">
     <div class="col-12">
